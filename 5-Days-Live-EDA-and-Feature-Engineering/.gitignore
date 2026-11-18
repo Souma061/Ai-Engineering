@@ -1,0 +1,9 @@
+data/
+Flight Prediction/
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.pkl
+*.pickle
+*.parquet

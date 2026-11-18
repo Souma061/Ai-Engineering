@@ -1,0 +1,11 @@
+venv/
+datas/
+.agents/
+.claude/
+.ipynb_checkpoints/
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.pkl
+*.parquet
